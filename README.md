@@ -27,7 +27,7 @@ Estudiante del ciclo superior de **Desarrollo de Aplicaciones Web (DAW)**. Me gu
   <tr>
     <td><b>Frontend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,js" alt="Frontend" />
+      <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css" alt="Frontend" />
     </td>
   </tr>
   <tr>
