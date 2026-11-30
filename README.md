@@ -45,7 +45,7 @@ Estudiante del ciclo superior de **Desarrollo de Aplicaciones Web (DAW)**. Me gu
   <tr>
     <td><b>Herramientas</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" alt="Herramientas" />
+      <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" alt="Herramientas" />
     </td>
   </tr>
 </table>
