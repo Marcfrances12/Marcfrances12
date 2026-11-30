@@ -33,7 +33,7 @@ Estudiante del ciclo superior de **Desarrollo de Aplicaciones Web (DAW)**. Me gu
   <tr>
     <td><b>Backend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,java,python" alt="Backend" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,java" alt="Backend" />
     </td>
   </tr>
   <tr>
